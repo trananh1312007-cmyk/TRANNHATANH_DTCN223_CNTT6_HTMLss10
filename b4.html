@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Gourmet Insights</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #faf7f2;
+            color: #333;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background-color: #222;
+            color: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 18px;
+            margin: 0;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* ===== MAIN ===== */
+        main {
+            width: 70%;
+            margin: 30px auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* ===== FEATURED POST ===== */
+        .featured {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .featured-card {
+            background: #fff;
+            width: 420px;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .featured-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .featured-card .content {
+            padding: 20px;
+        }
+
+        .featured-card h3 {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        .featured-card p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* ===== OTHER POSTS ===== */
+        .other-posts {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .post-item {
+            background: #fff;
+            padding: 15px 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+            font-size: 14px;
+        }
+
+        .post-item strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            main {
+                width: 90%;
+            }
+
+            .featured-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Gourmet Insights</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Blog</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <h2>Bài Viết Nổi Bật</h2>
+
+    <div class="featured">
+        <div class="featured-card">
+            <img src="https://images.unsplash.com/photo-1604908177522-402f4f7d47c5" alt="">
+            <div class="content">
+                <h3>Nghệ Thuật Plating Trong Fine Dining</h3>
+                <p>
+                    Khám phá cách các đầu bếp cao cấp biến mỗi món ăn thành
+                    một tác phẩm nghệ thuật đầy cảm xúc.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <h2>Các Bài Viết Khác</h2>
+
+    <div class="other-posts">
+        <div class="post-item">
+            <strong>Bí Quyết Chọn Nguyên Liệu Cao Cấp</strong>
+            Từ hải sản đến thịt bò Wagyu chuẩn Fine Dining.
+        </div>
+
+        <div class="post-item">
+            <strong>Xu Hướng Ẩm Thực 2025</strong>
+            Khi sự bền vững và sáng tạo lên ngôi.
+        </div>
+
+        <div class="post-item">
+            <strong>Rượu Vang & Nghệ Thuật Kết Hợp Món Ăn</strong>
+            Cách pairing rượu nâng tầm trải nghiệm ẩm thực.
+        </div>
+    </div>
+
+</main>
+
+<footer>
+    © 2025 Gourmet Insights | Fine Dining Blog
+</footer>
+
+</body>
+</html>

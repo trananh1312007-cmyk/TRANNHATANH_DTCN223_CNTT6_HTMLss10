@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Blog</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f6f3ee;
+            color: #333;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: #111;
+            color: #f5c542;
+            padding: 12px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 16px;
+            margin: 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 13px;
+        }
+
+        /* ===== MAIN ===== */
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            display: flex;
+            gap: 25px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            font-size: 16px;
+            color: #f5c542;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #111;
+            color: #aaa;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Food Blog</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Recipes</a>
+        <a href="#">Menu</a>
+    </nav>
+</header>
+
+<!-- CONTENT -->
+<div class="container">
+
+    <div class="card">
+        <h2>Món Khai Vị</h2>
+        <p>
+            Appetizer là món ăn nhẹ được dùng trước bữa chính,
+            giúp kích thích vị giác và chuẩn bị cho thực khách
+            thưởng thức các món tiếp theo.
+        </p>
+        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141">
+    </div>
+
+    <div class="card">
+        <h2>Món Chính</h2>
+        <p>
+            Main course chính là phần quan trọng nhất trong bữa ăn,
+            cung cấp năng lượng chính với các nguyên liệu cao cấp
+            và cách chế biến cầu kỳ.
+        </p>
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+    </div>
+
+    <div class="card">
+        <h2>Món Tráng Miệng</h2>
+        <p>
+            Dessert mang đến hương vị ngọt ngào kết thúc bữa ăn,
+            giúp cân bằng vị giác và để lại dư vị dễ chịu.
+        </p>
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Food Blog. All rights reserved.
+</footer>
+
+</body>
+</html>

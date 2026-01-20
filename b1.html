@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu Món Ăn</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Container chứa 4 món */
+        .menu-container {
+            width: 80%;
+            margin: 50px auto;
+            background-color: #f2f2f2;
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        /* Mỗi món ăn */
+        .food-item {
+            width: 150px;
+            text-align: center;
+        }
+
+        /* Ảnh nhỏ */
+        .food-item img {
+            width: 120px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Tên món */
+        .food-item p {
+            margin-top: 10px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Vegetable Salad">
+            <p>Vegetable Salad</p>
+        </div>
+
+        <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e" alt="Pasta">
+            <p>Pasta With Tomato<br>and Basil</p>
+        </div>
+
+        <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061" alt="Fruit Salad">
+            <p>Fruit Salad</p>
+        </div>
+
+        <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1604908177522-402f4f7d47c5" alt="Indian Egg Curry">
+            <p>Indian Egg Curry</p>
+        </div>
+    </div>
+
+</body>
+</html>
